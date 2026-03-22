@@ -1,0 +1,77 @@
+/* Custom Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Glassmorphism Effect */
+.glass {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Hover Animations */
+.activity-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.activity-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+}
+
+/* Modal Animation */
+#adminModal {
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Gallery Hover */
+#galleryGrid img {
+    transition: transform 0.6s ease;
+}
+
+/* Utility Classes */
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Responsive Mobile Menu */
+#mobileMenu {
+    transition: all 0.3s ease-in-out;
+    transform-origin: top;
+}
+
+#mobileMenu.hidden {
+    display: none;
+    transform: scaleY(0);
+    opacity: 0;
+}
+
+#mobileMenu:not(.hidden) {
+    display: block;
+    transform: scaleY(1);
+    opacity: 1;
+}
